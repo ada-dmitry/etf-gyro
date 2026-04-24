@@ -1,0 +1,14 @@
+portfolio:
+    TMOS@:
+        name: "Крупнейшие компании РФ"
+        figi: "TCS60A101X76"
+        uid: "f509af83-6e71-462f-901f-bcb073f6773b"
+        weight: 0.98
+        
+    RUB:
+        name: "Рублевый кэш"
+        figi: "RUB000UTSTOM"
+        uid: "a92e2e25-a698-45cc-a781-167cf465257c"
+        weight: 0.02
+
+corridor: 0.02
