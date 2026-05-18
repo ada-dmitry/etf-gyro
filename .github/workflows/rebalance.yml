@@ -2,8 +2,8 @@ name: Weekly Portfolio Rebalance
 
 on:
   # 1. Запуск по расписанию (каждый понедельник в 10:30 МСК)
-  schedule:
-    - cron: '30 7 * * 1' # Время в UTC (7:30 UTC = 10:30 МСК)
+  # schedule:
+    # - cron: '30 7 * * 1' # Время в UTC (7:30 UTC = 10:30 МСК)
 
   # 2. Возможность запустить вручную кнопкой в интерфейсе GitHub
   workflow_dispatch:
